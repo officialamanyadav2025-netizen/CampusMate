@@ -38,19 +38,19 @@ CampusMate/
 ## 📸 Project Screenshots
 
 ### 1. Dashboard
-![Dashboard](PIC1.jpeg)
+![Dashboard](PIC 1.jpeg)
 
 ### 2. Test Marks Record
-![Tasks](PIC2.jpeg)
+![Tasks](PIC 2.jpeg)
 
 ### 3. ANALYTICS
-![Pomodoro](PIC3.jpeg)
+![Pomodoro](PIC 3.jpeg)
 
 ### 4. EXAM PREPERATIONS
-![Study Notes](PIC4.jpeg)
+![Study Notes](PIC 4.jpeg)
 
 ### 5. STUDY NOTES
-![Progress](PIC5.jpeg)
+![Progress](PIC 5.jpeg)
 
 🚀 How to Run Locally
 
