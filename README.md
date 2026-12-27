@@ -35,6 +35,23 @@ CampusMate/
 └── js/
     └── script.js
 
+## 📸 Project Screenshots
+
+### 1. Dashboard
+![Dashboard](PIC1.jpeg)
+
+### 2. Test Marks Record
+![Tasks](PIC2.jpeg)
+
+### 3. ANALYTICS
+![Pomodoro](PIC3.jpeg)
+
+### 4. EXAM PREPERATIONS
+![Study Notes](PIC4.jpeg)
+
+### 5. STUDY NOTES
+![Progress](PIC5.jpeg)
+
 🚀 How to Run Locally
 
 1. Clone this repository:
